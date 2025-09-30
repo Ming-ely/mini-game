@@ -1,0 +1,75 @@
+:root{
+    --size: min(80vmin,420px);
+    --gap: 12px;
+    --green:#2ecc71; --red:#e74c3c; --yellow:#f1c40f; --blue:#3498db;
+    --glass: rgba(255,255,255,0.06);
+  }
+  *{box-sizing:border-box;font-family:Inter,system-ui,Arial,Helvetica,sans-serif}
+  body{
+    display:flex;align-items:center;justify-content:center;height:100vh;
+    margin:0;background:linear-gradient(180deg,#0f172a,#071029);color:#fff;
+  }
+  .card{
+    width:var(--size); padding:18px; border-radius:16px;
+    background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+    box-shadow: 0 8px 30px rgba(2,6,23,0.6);
+  }
+  .board{
+    width:100%; aspect-ratio:1; display:grid; grid-template-columns:1fr 1fr;
+    gap:var(--gap); border-radius:12px; padding:var(--gap);
+  }
+  .pad{
+    border-radius:10px; display:flex;align-items:center;justify-content:center;
+    font-weight:700;font-size:18px; user-select:none; cursor:pointer;
+    transition: transform 0.06s ease, filter 0.12s ease;
+  }
+  .pad:active{transform:scale(.98)}
+  .pad.dim{filter:brightness(.6)}
+  .pad.green{background:var(--green)}
+  .pad.red{background:var(--red)}
+  .pad.yellow{background:var(--yellow); color:#111}
+  .pad.blue{background:var(--blue)}
+  .meta{display:flex;align-items:center;justify-content:space-between;margin-top:12px;gap:12px}
+  .panel{display:flex;gap:8px;align-items:center}
+  .btn{
+    padding:8px 12px;border-radius:10px;background:var(--glass);border:1px solid rgba(255,255,255,0.04);
+    color:#fff; cursor:pointer;font-weight:600;
+  }
+  .label{font-size:13px;color:#cdd7e6aa}
+  .status{font-weight:700}
+  .small{font-size:13px;padding:6px 8px;border-radius:8px}
+  .score{font-weight:800;font-size:18px}
+  footer{font-size:12px;color:#9fb0c9;margin-top:10px;text-align:center}
+  .overlay {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.7);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+  }
+  .overlay-content {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    color: #111;
+    max-width: 320px;
+  }
+  .overlay-content img {
+    max-width: 100%;
+    margin: 12px 0;
+    border-radius: 8px;
+  }
+  .overlay-content button {
+    padding: 8px 16px;
+    background: #e74c3c;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  

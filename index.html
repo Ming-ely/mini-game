@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Thử Thách Trí Nhớ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card" role="application" aria-label="Color game">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+      <div>
+        <div style="font-weight:800;font-size:18px">Ghi Nhớ Màu</div>
+        <div class="label">Ghi nhớ chuỗi màu và lặp lại</div>
+      </div>
+      <div style="text-align:right">
+        <div class="score" id="levelDisplay">Level: 0</div>
+        <div class="label">High Score: <span id="highScoreDisplay">0</span></div>
+      </div>
+    </div>
+
+    <div class="board" id="board">
+      <div class="pad green" data-color="0" id="pad0" aria-label="Green"></div>
+      <div class="pad red" data-color="1" id="pad1" aria-label="Red"></div>
+      <div class="pad yellow" data-color="2" id="pad2" aria-label="Yellow"></div>
+      <div class="pad blue" data-color="3" id="pad3" aria-label="Blue"></div>
+    </div>
+
+    <div class="meta">
+      <div class="panel">
+        <button class="btn" id="startBtn">Start</button>
+        <button class="btn small" id="strictBtn">Strict: Off</button>
+      </div>
+      <div style="text-align:right">
+        <div class="label">Status</div>
+        <div class="status" id="status">Ready</div>
+      </div>
+    </div>
+
+    <footer>High Score sẽ được lưu trong trình duyệt của bạn.</footer>    
+  </div>
+  <div id="loseOverlay" class="overlay">
+    <div class="overlay-content">
+      <h2>You Lose!</h2>
+      <img src="youlose.jpg" alt="Game Over" />
+      <button id="closeOverlay">Close</button>
+    </div>
+  </div>  
+  <script src="script.js"></script>
+</body>
+</html>
